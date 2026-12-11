@@ -1,6 +1,7 @@
 # 08. DevOps and Infrastructure Audit
 
-Copy this prompt into Claude Code, Codex, Cursor, or another codebase-aware agent.
+Copy this prompt into Claude Code, Codex, Cursor (now Grok Build), or another
+codebase-aware agent.
 Run it from the root of the product or app you want to review.
 
 ## Prompt

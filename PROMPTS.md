@@ -1,7 +1,7 @@
 # Solo Founder Production Launch Prompts
 
-21 audit-first prompts for Claude Code, Codex, Cursor, and other codebase-aware
-agents.
+21 audit-first prompts for Claude Code, Codex, Cursor (now Grok Build), and
+other codebase-aware agents.
 
 Use one prompt at a time. Do not run this whole file as one giant prompt.
 Individual prompt files are available in [prompts/](prompts).

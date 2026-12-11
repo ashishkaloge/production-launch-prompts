@@ -228,7 +228,8 @@ Re-audit 2  c27a5f3  79/100        86/100       H1 H2 H3    H5
 - Audit-first, so agents do not rewrite your app before you understand the risk.
 - Built for founder-speed launches, not enterprise checklists.
 - Universal product/app checks with optional coverage for high-risk flows.
-- Cross-tool: works with Claude Code, Codex, Cursor, and most repo-aware agents.
+- Cross-tool: works with Claude Code, Codex, Cursor (now Grok Build), and most
+  repo-aware agents.
 - Output-focused: every prompt demands file paths, severity, impact, and fixes.
 - Leaves a record: prompt 10 writes a scorecard into your repo, and each
   re-audit shows what your fixes changed.
