@@ -40,11 +40,11 @@ These prompts turn that uncertainty into a repeatable launch checklist.
 | File | Use |
 | --- | --- |
 | [PROMPTS.md](PROMPTS.md) | 21 copy-paste prompts for codebase-aware agents |
-| [prompts/](prompts) | Same prompts split into individual files |
+| [Prompt index](prompts/README.md) | Same prompts split into individual files |
 | [CHECKLIST.md](CHECKLIST.md) | One-page launch readiness checklist |
 | [SCORECARD.md](SCORECARD.md) | Scorecard format prompt 10 writes, with re-audit history |
 | [docs/STANDARDS_MAP.md](docs/STANDARDS_MAP.md) | How this maps to public launch/security standards |
-| [examples/](examples) | Fictional sample output for contributors and users |
+| [Example scorecard](examples/fictional-saas-scorecard.md) | Follow one fictional SaaS release through two reviews |
 
 ### Part 1: Pre-Launch Audit
 
@@ -90,10 +90,8 @@ Work from a clean branch in the target app:
 git status --short --branch
 ```
 
-Then copy one prompt from [PROMPTS.md](PROMPTS.md) or [prompts/](prompts) into
-your agent. Do not run the entire file at once. The numbered names below are
-short labels; the exact prompt filenames are listed in
-[prompts/README.md](prompts/README.md).
+Then copy one prompt from [PROMPTS.md](PROMPTS.md) or choose a file from the
+[prompt index](prompts/README.md). Give your agent one prompt at a time.
 
 With Codex:
 
@@ -260,7 +258,7 @@ Maintained by [Ashish Kaloge](https://github.com/ashishkaloge).
 
 ## Related Public Projects
 
-- [Trim Instructions](https://github.com/ashishkaloge/coding-agent-guidelines/tree/main/skills/trim-instructions)
+- [Trim Instructions](https://github.com/ashishkaloge/coding-agent-guidelines/blob/main/skills/trim-instructions/SKILL.md)
   reviews `AGENTS.md` and `CLAUDE.md` for conflicting or repeated instructions
   while preserving release approvals.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines)
