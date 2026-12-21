@@ -9,8 +9,9 @@ to review a repository, rank launch blockers and check the fixes.
   one prompt at a time. For an app with AI features, include the
   [agent safety review](prompts/21-ai-and-agent-production-safety.md)
   before the verdict.
-- **Shipping a fix?** [Repeat the audit](prompts/10-launch-verdict-and-scalability-audit.md#re-audit-after-fixes)
-  and compare open blockers against the previous commit.
+- **Shipping a fix?** See [what to recheck after fixing a launch blocker](examples/fictional-saas-scorecard.md#what-to-recheck-after-fixing-a-launch-blocker),
+  then [repeat the audit](prompts/10-launch-verdict-and-scalability-audit.md#re-audit-after-fixes)
+  on the commit you plan to ship.
 
 [![Fictional launch scorecard before and after fixes: the baseline audit was not ready at 68 out of 100 with two critical blockers and five high priority issues, and the second re-audit scored 86 out of 100 with no critical blockers and one accepted high priority issue](docs/assets/fictional-launch-audit.svg)](examples/fictional-saas-scorecard.md)
 

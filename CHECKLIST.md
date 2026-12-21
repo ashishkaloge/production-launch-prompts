@@ -65,7 +65,8 @@ Do not launch if any of these are true:
 - [ ] Background jobs are idempotent.
 - [ ] Cron jobs cannot overlap dangerously.
 - [ ] The app shuts down gracefully.
-- [ ] A rollback can be completed quickly.
+- [ ] A timed rollback meets the recovery target. The previous version can
+  still use data saved by the new version.
 
 ## Observability
 
@@ -86,8 +87,12 @@ Do not launch if any of these are true:
 
 ## Launch Verdict
 
+Keep the verdict at `NOT READY` while any go/no-go check fails or remains
+unverified. See [how a fictional SaaS founder checked the fixes](examples/fictional-saas-scorecard.md#what-to-recheck-after-fixing-a-launch-blocker)
+before changing the verdict.
+
 ```text
-Verdict: READY / NOT READY
+Verdict: PRODUCTION READY / NOT READY
 Critical blockers:
 High priority fixes:
 Launch owner:
