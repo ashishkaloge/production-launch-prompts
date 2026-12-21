@@ -1,12 +1,16 @@
 # Production Launch Prompts for Solo Founders
 
-21 audit-first prompts for Claude Code, Codex, and other codebase-aware agents
-before real users or production traffic are involved.
+Is your app ready for its first users? Use this **production readiness
+checklist** and 21 prompts with Claude Code, Codex or another coding agent
+to review a repository, rank launch blockers and check the fixes.
 
-This is for solo founders who need a practical launch review without enterprise
-process. It works for SaaS, marketplaces, AI products, internal tools, mobile
-apps, APIs, dashboards, and most software products where security, reliability,
-data integrity, and user trust matter.
+- **Planning a launch?** Start with the [one-page checklist](CHECKLIST.md).
+- **Already have an app?** Run the [existing app review](#existing-app-quick-start)
+  one prompt at a time. For an app with AI features, include the
+  [agent safety review](prompts/21-ai-and-agent-production-safety.md)
+  before the verdict.
+- **Shipping a fix?** [Repeat the audit](prompts/10-launch-verdict-and-scalability-audit.md#re-audit-after-fixes)
+  and compare open blockers against the previous commit.
 
 [![Fictional launch scorecard before and after fixes: the baseline audit was not ready at 68 out of 100 with two critical blockers and five high priority issues, and the second re-audit scored 86 out of 100 with no critical blockers and one accepted high priority issue](docs/assets/fictional-launch-audit.svg)](examples/fictional-saas-scorecard.md)
 
@@ -255,9 +259,9 @@ Maintained by [Ashish Kaloge](https://github.com/ashishkaloge).
 
 ## Related Public Projects
 
-- [Awesome Agent Instructions](https://github.com/ashishkaloge/awesome-agent-instructions)
-  provides patterns and a skill for reviewing and simplifying coding-agent
-  instructions while preserving project constraints.
+- [Trim Instructions](https://github.com/ashishkaloge/coding-agent-guidelines/tree/main/skills/trim-instructions)
+  reviews `AGENTS.md` and `CLAUDE.md` for conflicting or repeated instructions
+  while preserving release approvals.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines)
   gives coding agents practical working rules.
 - [Awesome Agentic Engineering](https://github.com/ashishkaloge/awesome-agentic-engineering)
